@@ -152,6 +152,8 @@ title. Use exactly one space on each side of the hyphen:
 - LightOJ: `lightoj - <official problem name>` when the public URL exposes no
   stable numeric problem identifier, for example `lightoj - Closest Distance`.
 - CSES: `cses<task_number> - <official problem name>`.
+- LeetCode: `LC <task_id> - <task_name>`, for example
+  `LC 3725 - Count Ways to Choose Coprime Integers from Rows`.
 
 Treat the canonical URL and official judge metadata as authoritative. If a
 user-supplied code conflicts with the URL or metadata, surface the ambiguity
